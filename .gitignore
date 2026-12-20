@@ -1,0 +1,36 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials and editor/OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Training datasets, checkpoints, and generated runs
+/*/data/
+/*/runs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.log
+*.tmp
+*.pid
+*.lock
+
+# MixReact assets and generated outputs
+/assets/
+data/
+/runs/
+/dist/
